@@ -2,7 +2,7 @@
 
 Name:           glib-networking
 Version:        2.50.0
-Release:        1%{?dist}
+Release:        1.1%{?dist}
 Summary:        Networking support for GLib
 
 License:        LGPLv2+
@@ -71,6 +71,9 @@ gio-querymodules-%{__isa_bits} %{_libdir}/gio/modules
 %{_datadir}/installed-tests
 
 %changelog
+* Tue Sep 15 2026 Philippe Coval <philippe.coval@vates.tech> - 2.50.0-1.1
+- Rebuild on updated gnutls
+
 * Mon Sep 19 2016 Kalev Lember <klember@redhat.com> - 2.50.0-1
 - Update to 2.50.0
 - Resolves: #1386876
