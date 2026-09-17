@@ -2,7 +2,7 @@
 
 Name:           glib-networking
 Version:        2.50.0
-Release:        1.1%{?dist}
+Release:        1.1~XCPNG3564.2%{?dist}
 Summary:        Networking support for GLib
 
 License:        LGPLv2+
